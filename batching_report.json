@@ -1,0 +1,95 @@
+{
+  "comparison_date": "2026-06-10T17:33:02.095313",
+  "results": [
+    {
+      "num_requests": 1,
+      "sequential": {
+        "strategy": "sequential",
+        "num_requests": 1,
+        "total_time_ms": 210,
+        "avg_per_request_ms": 210,
+        "gpu_utilization_pct": 35
+      },
+      "dynamic_batching": {
+        "strategy": "dynamic_batching",
+        "num_requests": 1,
+        "total_time_ms": 280,
+        "avg_per_request_ms": 280.0,
+        "gpu_utilization_pct": 85
+      },
+      "speedup_x": 0.75
+    },
+    {
+      "num_requests": 4,
+      "sequential": {
+        "strategy": "sequential",
+        "num_requests": 4,
+        "total_time_ms": 840,
+        "avg_per_request_ms": 210,
+        "gpu_utilization_pct": 35
+      },
+      "dynamic_batching": {
+        "strategy": "dynamic_batching",
+        "num_requests": 4,
+        "total_time_ms": 280,
+        "avg_per_request_ms": 70.0,
+        "gpu_utilization_pct": 85
+      },
+      "speedup_x": 3.0
+    },
+    {
+      "num_requests": 8,
+      "sequential": {
+        "strategy": "sequential",
+        "num_requests": 8,
+        "total_time_ms": 1680,
+        "avg_per_request_ms": 210,
+        "gpu_utilization_pct": 35
+      },
+      "dynamic_batching": {
+        "strategy": "dynamic_batching",
+        "num_requests": 8,
+        "total_time_ms": 280,
+        "avg_per_request_ms": 35.0,
+        "gpu_utilization_pct": 85
+      },
+      "speedup_x": 6.0
+    },
+    {
+      "num_requests": 16,
+      "sequential": {
+        "strategy": "sequential",
+        "num_requests": 16,
+        "total_time_ms": 3360,
+        "avg_per_request_ms": 210,
+        "gpu_utilization_pct": 35
+      },
+      "dynamic_batching": {
+        "strategy": "dynamic_batching",
+        "num_requests": 16,
+        "total_time_ms": 280,
+        "avg_per_request_ms": 17.5,
+        "gpu_utilization_pct": 85
+      },
+      "speedup_x": 12.0
+    },
+    {
+      "num_requests": 32,
+      "sequential": {
+        "strategy": "sequential",
+        "num_requests": 32,
+        "total_time_ms": 6720,
+        "avg_per_request_ms": 210,
+        "gpu_utilization_pct": 35
+      },
+      "dynamic_batching": {
+        "strategy": "dynamic_batching",
+        "num_requests": 32,
+        "total_time_ms": 280,
+        "avg_per_request_ms": 8.75,
+        "gpu_utilization_pct": 85
+      },
+      "speedup_x": 24.0
+    }
+  ]
+}
