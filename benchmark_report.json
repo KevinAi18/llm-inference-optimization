@@ -1,0 +1,157 @@
+{
+  "model": "Mistral-7B",
+  "benchmark_date": "2026-06-10T17:32:55.388902",
+  "results": [
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "fp16",
+      "batch_size": 1,
+      "latency": {
+        "avg_ms": 447.92,
+        "p95_ms": 460.53,
+        "p99_ms": 460.53
+      },
+      "throughput_tokens_per_sec": 28,
+      "memory": {
+        "gpu_memory_gb": 14.0,
+        "gpu_utilization_pct": 62
+      },
+      "timestamp": "2026-06-10T17:32:55.388512"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "fp16",
+      "batch_size": 4,
+      "latency": {
+        "avg_ms": 447.92,
+        "p95_ms": 460.53,
+        "p99_ms": 460.53
+      },
+      "throughput_tokens_per_sec": 112,
+      "memory": {
+        "gpu_memory_gb": 14.0,
+        "gpu_utilization_pct": 62
+      },
+      "timestamp": "2026-06-10T17:32:55.388772"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "fp16",
+      "batch_size": 8,
+      "latency": {
+        "avg_ms": 447.92,
+        "p95_ms": 460.53,
+        "p99_ms": 460.53
+      },
+      "throughput_tokens_per_sec": 224,
+      "memory": {
+        "gpu_memory_gb": 14.0,
+        "gpu_utilization_pct": 62
+      },
+      "timestamp": "2026-06-10T17:32:55.388796"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "8bit",
+      "batch_size": 1,
+      "latency": {
+        "avg_ms": 317.92,
+        "p95_ms": 330.53,
+        "p99_ms": 330.53
+      },
+      "throughput_tokens_per_sec": 38,
+      "memory": {
+        "gpu_memory_gb": 8.5,
+        "gpu_utilization_pct": 74
+      },
+      "timestamp": "2026-06-10T17:32:55.388813"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "8bit",
+      "batch_size": 4,
+      "latency": {
+        "avg_ms": 317.92,
+        "p95_ms": 330.53,
+        "p99_ms": 330.53
+      },
+      "throughput_tokens_per_sec": 152,
+      "memory": {
+        "gpu_memory_gb": 8.5,
+        "gpu_utilization_pct": 74
+      },
+      "timestamp": "2026-06-10T17:32:55.388828"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "8bit",
+      "batch_size": 8,
+      "latency": {
+        "avg_ms": 317.92,
+        "p95_ms": 330.53,
+        "p99_ms": 330.53
+      },
+      "throughput_tokens_per_sec": 304,
+      "memory": {
+        "gpu_memory_gb": 8.5,
+        "gpu_utilization_pct": 74
+      },
+      "timestamp": "2026-06-10T17:32:55.388842"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "4bit",
+      "batch_size": 1,
+      "latency": {
+        "avg_ms": 207.92,
+        "p95_ms": 220.53,
+        "p99_ms": 220.53
+      },
+      "throughput_tokens_per_sec": 58,
+      "memory": {
+        "gpu_memory_gb": 4.2,
+        "gpu_utilization_pct": 85
+      },
+      "timestamp": "2026-06-10T17:32:55.388857"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "4bit",
+      "batch_size": 4,
+      "latency": {
+        "avg_ms": 207.92,
+        "p95_ms": 220.53,
+        "p99_ms": 220.53
+      },
+      "throughput_tokens_per_sec": 232,
+      "memory": {
+        "gpu_memory_gb": 4.2,
+        "gpu_utilization_pct": 85
+      },
+      "timestamp": "2026-06-10T17:32:55.388871"
+    },
+    {
+      "model_name": "Mistral-7B",
+      "quantization": "4bit",
+      "batch_size": 8,
+      "latency": {
+        "avg_ms": 207.92,
+        "p95_ms": 220.53,
+        "p99_ms": 220.53
+      },
+      "throughput_tokens_per_sec": 464,
+      "memory": {
+        "gpu_memory_gb": 4.2,
+        "gpu_utilization_pct": 85
+      },
+      "timestamp": "2026-06-10T17:32:55.388884"
+    }
+  ],
+  "summary": {
+    "fp16_vs_4bit": {
+      "latency_reduction_pct": 53.6,
+      "memory_reduction_pct": 70.0,
+      "throughput_gain_pct": 107.1
+    }
+  }
+}
